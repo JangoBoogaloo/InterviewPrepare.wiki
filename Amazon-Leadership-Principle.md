@@ -45,5 +45,44 @@ Fierce feedback to developers in my team want to promote
 * Solo implement a feature trusted.
 
 # Insist on the Highest Standards
+Unity Gaming Services CLI have serializable output (JSON output).
+* Centralize the JSON output is complicated.
+* Different service team have different output content.
+* Long discussion.
+* Insist and make it part of the framework.
+* User's output always serializable
 
+# Bias For Action - Decision Revertible
+Lucky VR - Replace Legacy Input Code with New Input System
+* 1 line switch between legacy and new code.
+* Remove legacy after stable for a couple version
 
+# Frugality - Saving Cost
+* Developer Time
+* Refactor Legacy Code with new Input System
+
+# Earn Trust - Fail and Prove again
+* 1st time join - a PR with over 100 feedback
+* Honest, carefully review and execute
+* Reach to promotion recommendation
+
+# Dive Deep - Hands On
+
+* Modify a 3rd party Existing Mock Server. Make it extendible for our testing requirements.
+* Discuss and define the UX with UX designer
+
+# Disagree and Commit
+UGS window and build error for unlink
+
+# Deliver Results
+Unity Gaming Services
+* Daily Release
+* Usage tracking
+* Analyze story and understand the pros/cons
+
+# Best Employer
+
+* Accelerate developers in Unity Gaming Service
+* Help teams to improve over UX and consistency
+* CI/CD fast delivery.
+* code stripping feature, enable disable test
