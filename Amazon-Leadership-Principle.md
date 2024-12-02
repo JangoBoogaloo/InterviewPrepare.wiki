@@ -26,7 +26,7 @@ Base on a dependency injection framework develop by principle developers.
 # Invent and Simplify
 
 ### Situation
-Epson Smart glasses AR SDK Scene tracking. Needs a marker for reference. But marker does not represent actual use case.
+Epson Smart glasses AR SDK Scene tracking. Needs a marker for reference. But marker does not represent actual use case. Only 90 degree tracking and measure.
 
 ### Tasks
 I need to invent a solution to measure scene tracking accuracy without using marker.
