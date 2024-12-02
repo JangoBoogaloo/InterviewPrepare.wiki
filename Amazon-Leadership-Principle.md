@@ -24,11 +24,22 @@ Base on a dependency injection framework develop by principle developers.
 * We `define guideline for the UX`, use `framework to ensure` each command module follow the fundamental guideline.
 
 # Invent and Simplify
-* Lucky VR: Unity Library reload - huge amount of time.
-* Build takes huge amount of time.
-* Git commit compare difference. Logic complicated. Difficult to achieve.
-* Commit in a text file as a label to bisect the version control
-* different build agents for different time period.
+
+### Situation
+Epson Smart glasses AR SDK Scene tracking. Needs a marker for reference. But marker does not represent actual use case.
+
+### Tasks
+I need to invent a solution to measure scene tracking accuracy without using marker.
+
+### Action
+1. Use motion tracking marker on glasses instead of in scene.
+2. Calibrate different coordinate system between motion tracking and AR SDK tracking. Gaussian newton algorithm.
+3. High frequency display motion tracking time with QR code, glass camera captures the QR code images and be able to sync time.
+
+### Result
+* Accuracy `95%` compare with original marker. Visually seems more accurate.
+* Cover `360` degree full scene measure compare with orgin `90` degree. 4 times more range.
+* 2 times distance accuracy measure.
 
 # Are Right, A lot - Best Idea Wins
 * Unity Gaming Service core team. Link project. Set service ID for the game to auth service.
