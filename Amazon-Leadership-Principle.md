@@ -1,14 +1,24 @@
 # Customer Obsession - User First
 
-Unity Service Core team.
-1. User feedback: service difficult to use. Fail to run or init.
-2. Read user feedback. But track user behaviour (option to disable).
+## Situation
+Unity Service each service develop their own API and UI. Very difficult for user to develop service. SDK failed a lot due to dependency.
+
+## Task
+Instead of let user resolve dependency across services. Our team need to centralize service communication, interaction and dependency.
+
+## Action
+Base on a dependency injection framework develop by principle developers. 
+* I communicated with `15 different service` teams. Guide them onboard to the injection framework.
+* I implemented telemetry to track user usage data, measure how user use our API. 
+
+## Result
+* With telemetry and dashboard I implemented. I can see more than `10k` different game titles start using our new SDK and gaming service.
+* Identify service bottleneck, improve the  and P99.9 with `service init time < 1 seconds`.
 
 # Ownership
-
 * Initially we design a framework for Unity Gaming Services Command Line Interface.
 * We started to realize user's request and needs for automation.
-* Instead of letting every service team responsible for their own command behaviour. 
+* Instead of letting every service team responsible for their own command behavior. 
 * We `define guideline for the UX`, use `framework to ensure` each command module follow the fundamental guideline.
 
 # Invent and Simplify
