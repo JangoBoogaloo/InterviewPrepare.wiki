@@ -1,19 +1,19 @@
 # Customer Obsession - User First
 
-## Situation
+### Situation
 Unity Service each service develop their own API and UI. Very difficult for user to develop service. SDK failed a lot due to dependency.
 
-## Task
+### Task
 Instead of let user resolve dependency across services. Our team need to centralize service communication, interaction and dependency.
 
-## Action
+### Action
 Base on a dependency injection framework develop by principle developers. 
 * I communicated with `15 different service` teams. Guide them onboard to the injection framework.
 * Design API interface for them base on discussion. 
 * I implemented telemetry to track user usage data, measure how user `15 service team` API. 
 * I set up mono repo CI/CD to support service team SDK unit testing/integration testing and daily release.
 
-## Result
+### Result
 * With telemetry and dashboard I implemented. I can see more than `10k` different game titles start using our new SDK and gaming service.
 * Identify service bottleneck, improve the  and P99.9 with `service init time < 1 seconds`.
 
