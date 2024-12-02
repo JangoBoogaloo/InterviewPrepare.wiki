@@ -32,18 +32,6 @@ Unity Service Core team.
 * Layoff - Apply My knowledge to build an actual game - Company growing and complexity increase
 * Amazon Company Scalable
 
-# Hire and Develop the Best
-* Fierce feedback (What's great, What failed).
-
-## Hire
-* 87% for the coding interview in Unity
-* Bad code naming I vote for rejection.
-
-## Develop
-Fierce feedback to developers in my team want to promote
-* Code reviews and code quality
-* Solo implement a feature trusted.
-
 # Insist on the Highest Standards
 Unity Gaming Services CLI have serializable output (JSON output).
 * Centralize the JSON output is complicated.
@@ -56,10 +44,6 @@ Unity Gaming Services CLI have serializable output (JSON output).
 Lucky VR - Replace Legacy Input Code with New Input System
 * 1 line switch between legacy and new code.
 * Remove legacy after stable for a couple version
-
-# Frugality - Saving Cost
-* Developer Time
-* Refactor Legacy Code with new Input System
 
 # Earn Trust - Fail and Prove again
 * 1st time join - a PR with over 100 feedback
@@ -80,9 +64,3 @@ Unity Gaming Services
 * Usage tracking
 * Analyze story and understand the pros/cons
 
-# Best Employer
-
-* Accelerate developers in Unity Gaming Service
-* Help teams to improve over UX and consistency
-* CI/CD fast delivery.
-* code stripping feature, enable disable test
