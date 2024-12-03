@@ -102,23 +102,39 @@ Setup the mono repo with necessary feature to ensure standard.
 * After month, all test passed. New team onboarding go through the standard testing process.
 * `10k` game companies run our service SDK and error logs help service team to identify error.
 
-
-
-* Centralize the JSON output is complicated.
-* Different service team have different output content.
-* Long discussion.
-* Insist and make it part of the framework.
-* User's output always serializable
-
 # Bias For Action - Decision Revertible
-Lucky VR - Replace Legacy Input Code with New Input System
-* 1 line switch between legacy and new code.
-* Remove legacy after stable for a couple version
+
+### Situation
+Lucky VR - Legacy input code highly decoupled and very difficult to upgrade or replace input SDK.
+
+### Task
+Replace input code to use a event driven adaptor pattern.
+
+### Action
+After replace, have 1 line switch to switch between legacy code and new pattern. Control through backend. Tested.
+
+### Result
+* In some corner case, bug exist for new pattern code. Diagnostic report shows 100 user impacted.
+* Switch back to legacy code, user issue resolved.
+* Fix bugs for following iteration, after 1 year, remove legacy code.
 
 # Earn Trust - Fail and Prove again
-* 1st time join - a PR with over 100 feedback
-* Honest, carefully review and execute
-* Reach to promotion recommendation
+
+### Situation
+Unity Gaming service requires a centralize task scheduler. So each service task can be scheduled and behave consistently.
+
+### Task
+Write scheduler but initially my PR receive over 100 feedback.
+
+### Action
+1. Carefully read and understand those feedbacks.
+2. Accept and fix the issue in my code. 
+3. Provide opinion for optimization, plan it in different PRs.
+4. Iteratively improve and get team approval.
+
+### Result
+* Scheduler is widely used in 15 different services without any bug report. 
+* Easily modify and extend to support future requirement (multi-thread).
 
 # Dive Deep - Hands On
 
