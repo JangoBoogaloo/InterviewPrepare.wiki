@@ -11,6 +11,7 @@ Base on a dependency injection framework develop by principle developers.
 * I communicated with `15 different service` teams. Guide them onboard to the injection framework.
 * Design API interface for them base on use case they provided (runtime, editor). 
 * I implemented telemetry to track user usage data, measure how user use the `15 service team` API. 
+* I implemented diagnostic feature, 15 service team only need to call the feature with the package and service already labeled and sorted.
 * I set up mono repo CI/CD to support service team SDK unit testing/integration testing and daily release.
 
 ### Result
