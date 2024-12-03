@@ -82,7 +82,28 @@ Given the user impact and discuss with UX. I push back the idea but leader insis
 * Amazon Company Scalable
 
 # Insist on the Highest Standards
-Unity Gaming Services CLI have serializable output (JSON output).
+
+### Situation
+Unity Gaming Service SDK and CLI both requires a mono repo to let different service team collaborate and develop.
+
+### Task
+Setup the mono repo with necessary feature to ensure standard.
+
+### Action
+1. I setup code style guard. Not following the defined code style will fail to compile
+2. CI automate testing. With test coverage 80%. Lower than that will fail.
+3. Integration testing, test should pass when new feature added.
+4. Acceptance testing before release.
+5. Telemetry Diagnostic log to notify service team.
+
+### Result
+* `15` service team product onboard to our mono repo.
+* At beginning 80% of them fail our test, package standard, code standard, coverage.
+* After month, all test passed. New team onboarding go through the standard testing process.
+* `10k` game companies run our service SDK and error logs help service team to identify error.
+
+
+
 * Centralize the JSON output is complicated.
 * Different service team have different output content.
 * Long discussion.
