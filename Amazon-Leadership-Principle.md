@@ -151,8 +151,23 @@ Write scheduler but initially my PR receive over 100 feedback.
 
 # Dive Deep - Hands On
 
-* Modify a 3rd party Existing Mock Server. Make it extendible for our testing requirements.
-* Discuss and define the UX with UX designer
+### Situation
+Unity Cloud Code service onboard to UGS CLI. Their service API is barebone. 
+* Set require a full javascript text and a full JSON text as input.
+* Get will return a single text stream with both.
+
+### Task
+Resolve the UX problem for cloud code without changing cloud code service API.
+
+### Action
+I dive deep in to learn cloud code service. Understand these javascript and JSON is evaluated. 
+Implemented an evaluation script in CLI using different javaScript runtime.
+NodeJS, Rust (Deno).
+
+
+### Result
+1. User only need to provide a single Javascript file for configuration, following the same file format as UGS web dashboard.
+2. From user analytics we identified over 100 games using this CLI feature.
 
 # Backbone - Disagree and Commit
 UGS window and build error for unlink
