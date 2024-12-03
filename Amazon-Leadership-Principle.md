@@ -115,7 +115,7 @@ Setup the mono repo with necessary feature to ensure standard.
 * After month, all test passed. New team onboarding go through the standard testing process.
 * `10k` game companies run our service SDK and error logs help service team to identify error.
 
-# Bias For Action - Decision Revertible
+# Bias For Action - Revertible
 
 ### Situation
 Lucky VR - Legacy input code highly decoupled and very difficult to upgrade or replace input SDK.
