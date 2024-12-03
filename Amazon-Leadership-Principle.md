@@ -18,10 +18,23 @@ Base on a dependency injection framework develop by principle developers.
 * Identify service bottleneck, improve the  and P99.9 with `service init time < 1 seconds`.
 
 # Ownership
-* Initially we design a framework for Unity Gaming Services Command Line Interface.
-* We started to realize user's request and needs for automation.
-* Instead of letting every service team responsible for their own command behavior. 
-* We `define guideline for the UX`, use `framework to ensure` each command module follow the fundamental guideline.
+### Situation
+Unity gaming service, each service have their own SDK and own work flow. Each team service configuration is different. User (game developers) have adapt to different configuration, manage by themselves.
+
+### Task
+Design CLI tool to support different service configuration automation.
+
+### Action
+* I drive the standard of CLI UX requirement, define the UX with UX designer and 7 different teams.
+* I implemented a CLI framework such that each team can implement the framework and have standardize input argument for CLI, and output format.
+* Telemetry implemented. To track user use CLI behavior and analyze CLI UX.
+* Onboard 7 different teams, code review, audit, manage release schedule.
+
+
+### Result
+* `7` different team onboarded to CLI, using my CLI framework. Development time shorten to within 1 week to support their CLI.
+* CLI released and we identifed `100` different game companies using CLI and identify usage pattern.
+* Base on user data, define configuration as code concept. Batch process configuration
 
 # Invent and Simplify
 
