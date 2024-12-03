@@ -75,11 +75,24 @@ Given the user impact and discuss with UX. I push back the idea but leader insis
 * They don't want that. Eventually we reverted back this feature.
 
 # Learn and Be Curious
-* Epson AR Glasses (compute performance?) 
-* AMD (GPU accelerate, scaling) (3D CG World)
-* Unity Game Engine - game service 
-* Layoff - Apply My knowledge to build an actual game - Company growing and complexity increase
-* Amazon Company Scalable
+
+### Situation
+Unity Gaming Service each service team have their own development, API difficult to use. Errors & bugs
+
+### Task
+Centralize
+
+### Action
+* Mono repo
+* unity package standard
+* CI/CD
+* UX discuss with UX designer
+* User analytics discuss with BI team.
+* Javascript and Rust
+
+### Result
+* 10k games, with usage analytics showing our new SDK and tools widely used.
+* CI/CD shows SDK with high quality.
 
 # Insist on the Highest Standards
 
