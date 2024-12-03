@@ -55,11 +55,24 @@ I need to invent a solution to measure scene tracking accuracy without using mar
 * 2 times distance accuracy measure.
 
 # Are Right, A lot - Best Idea Wins
-* Unity Gaming Service core team. Link project. Set service ID for the game to auth service.
-* Initially can detect the error at build time and fail build
-* Talk with build team, some builds take long time and using build service takes money.
-* Service fail does not mean Game fail. Game developer might still want the game for test and run.
-* Still have a warning message in build service. So game developer is aware what is wrong.
+
+### Situation
+Unity Gaming Service require linking game project with service. Without linking project, 60% of the service will not work.
+
+### Task
+As a service core team. We need to implemented the linking feature, and if the feature is not linked, give user error message. 
+
+### Action
+Initially our team and leadership believes we should always show error for linking. 
+To confirm this implementation. I schedule the meeting with different service team and discuss this behaviour. Ended it is not the case.
+* Some service does not require linking.
+* show error might fail the build. Game might be able to operate without gaming service.
+
+Given the user impact and discuss with UX. I push back the idea but leader insist. I decided to not directly throw an error, but log error messages to notify user.
+
+### Result
+* From user data analytics we see over `1000` game team hit this error. Even log error messages getting complain from users. 
+* They don't want that. Eventually we reverted back this feature.
 
 # Learn and Be Curious
 * Epson AR Glasses (compute performance?) 
