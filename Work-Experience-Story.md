@@ -22,7 +22,7 @@
 ### Problem
 * Many Unity Gaming Services require game developer to link project to function
 * Link project can help company track how service is use
-* Want to throw error to user if project unlink
+* Manager level want to throw error to user if project unlink, lead game developer to link
 
 ### Resolve
 * Some service don't require link project
@@ -31,7 +31,20 @@
 
 ### Data
 * Large amount of user complain about the project link error.
-* 
+
+## Scheduler
+
+### Problem
+* Estimate and work on task, with only minimum analysis on functional requirement
+* PR receive above 100 comments and feedback
+* Difficult to resolve, hard to complete within deadline
+
+### Resolve
+* Talk with PM and reviewer, confirm functional requirement and non-functional requirement
+* Break down to tasks
+* Sort priority
+* Break PR into smaller PRs to resolve each task
+* Documentation limitations and use case
 
 # Epson
 
