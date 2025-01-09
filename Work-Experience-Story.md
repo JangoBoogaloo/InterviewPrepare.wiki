@@ -61,4 +61,11 @@
 * Get the smart glasses camera location (extrinsic), use gaussian newton algorithm, capture a large amount of data, then evenly distributed filter.
 * Ico-sphere guidance on the even distribution.
 
+## Mentor Intern Student, create a demo
 
+### Problem
+* AR demo our Epson smart glasses SDK
+* Graphic, tracking, hide problem
+* Create it with intern
+* Brain storm, UX, requirement and limitation
+* Company image and branding
