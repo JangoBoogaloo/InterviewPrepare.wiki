@@ -38,3 +38,14 @@
 ## Ground Truth System
 
 ### Problem
+* Measure object tracking accuracy of epson smart glasses
+* Different environment (lighting, background, occlusion)
+* Before was using paper marker around object, but not allowed now
+
+### Resolve
+* Motion tracking system, put marker on smart glasses instead of tracking object
+* Sync time between motion tracking system and smart glasses: high frequency display and QR code timestamp.
+* Get the smart glasses camera location (extrinsic), use gaussian newton algorithm, capture a large amount of data, then evenly distributed filter.
+* Ico-sphere guidance on the even distribution.
+
+
