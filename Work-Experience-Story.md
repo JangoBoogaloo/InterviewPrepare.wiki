@@ -1,0 +1,40 @@
+# Lucky VR
+
+## Certificate Pinning
+
+### Problem
+* Tight deadline: 1 week implementation and test
+* Dangerous behavior: quit game for player
+
+### Resolve
+* Diagnostic and telemetry: tracking user behavior
+* Backend control fallback: disable feature
+* Hotfix after identified the problem
+
+### Data
+* Large amount of user from europe or asia region face problem
+* Not more problem after hot fix
+
+# Unity
+
+## Project Unlink Throw Error
+
+### Problem
+* Many Unity Gaming Services require game developer to link project to function
+* Link project can help company track how service is use
+* Want to throw error to user if project unlink
+
+### Resolve
+* Some service don't require link project
+* Build should not fail
+* We pop up a warning notification for project unlink and log error message, instead of of throw an exception
+
+### Data
+* Large amount of user complain about the project link error.
+* 
+
+# Epson
+
+## Ground Truth System
+
+### Problem
